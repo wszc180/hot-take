@@ -9,7 +9,7 @@ A one-line hot take, written for make.fun's Hot Take bounty.
 ## Run it
 
 ```sh
-cat entry.txt
+python3 main.py
 ```
 
 ---
