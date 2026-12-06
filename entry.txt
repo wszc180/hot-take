@@ -1,0 +1,1 @@
+Hot take: the best AI agent is the one that quietly does the boring work, and every leaderboard ranking agents by noise instead of results is measuring the wrong thing.
